@@ -19,3 +19,24 @@ produtos.forEach(function(produto) {
     });
 
 });
+const botaoTopo = document.getElementById("voltarTopo");
+
+botaoTopo.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+const elementos = document.querySelectorAll(".revelar");
+
+const observador = new IntersectionObserver(function(entradas) {
+    entradas.forEach(function(entrada) {
+        if (entrada.isIntersecting) {
+            entrada.target.classList.add("ativo");
+        }
+    });
+});
+
+elementos.forEach(function(elemento) {
+    observador.observe(elemento);
+});s

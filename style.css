@@ -392,3 +392,58 @@ html {
     transform: translateY(-3px);
     box-shadow: 0 8px 18px rgba(54, 92, 70, 0.12);
 }
+html {
+    scroll-behavior: smooth;
+}
+.menu-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(54, 92, 70, 0.15);
+}
+.voltar-topo {
+    position: fixed;
+    bottom: 90px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: #365c46;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 1;
+
+    transition: 0.3s;
+}
+
+.voltar-topo:hover {
+    background-color: #2d543e;
+    transform: translateY(-5px);
+}
+header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    background-color: #f8f5e9;
+}
+.revelar {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.revelar.ativo {
+    opacity: 1;
+    transform: translateY(0);
+}
