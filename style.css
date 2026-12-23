@@ -411,8 +411,8 @@ html {
     height: 45px;
     border: none;
     border-radius: 50%;
-    background-color: #365c46;
-    color: white;
+    background-color: #f8f5e9;
+color: #365c46;
     font-size: 24px;
     cursor: pointer;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
@@ -446,4 +446,11 @@ header {
 .revelar.ativo {
     opacity: 1;
     transform: translateY(0);
+}
+html {
+    scroll-behavior: smooth;
+}
+.menu-card.revelar.ativo:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(54, 92, 70, 0.15);
 }

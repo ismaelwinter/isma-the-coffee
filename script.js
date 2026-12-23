@@ -33,10 +33,24 @@ const observador = new IntersectionObserver(function(entradas) {
     entradas.forEach(function(entrada) {
         if (entrada.isIntersecting) {
             entrada.target.classList.add("ativo");
+        } else {
+            entrada.target.classList.remove("ativo");
         }
     });
 });
-
 elementos.forEach(function(elemento) {
     observador.observe(elemento);
-});s
+});
+const linksMenu = document.querySelectorAll("nav a");
+
+linksMenu.forEach(function(link) {
+    link.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        const destino = document.querySelector(link.getAttribute("href"));
+
+        destino.scrollIntoView({
+            behavior: "smooth"
+        });
+    });
+});
